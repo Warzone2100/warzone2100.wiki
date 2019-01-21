@@ -1,5 +1,3 @@
-# Welcome to the Warzone 2100 Wiki
-
 Useful links: [[Compile Guide]] • [[Wiki timeline]] • [Ticket timeline](https://github.com/Warzone2100/warzone2100/issues) • [Commit timeline](https://github.com/Warzone2100/warzone2100/commits/master)
 
 ## Documentation
